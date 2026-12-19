@@ -1,51 +1,51 @@
 {
   "cloudflare-incident": {
     "found": true,
-    "fingerprint": "e8e1a8cb99743c9a5f3403616c0f6195df265088f2d408f33fdc25842cd6834b",
+    "fingerprint": "e9598dff742e96061e2d62451938df083906e57e4797ffee992dec0bb38a4571",
     "lastStatus": 200,
-    "lastChecked": "2026-12-19T17:16:20.405Z",
+    "lastChecked": "2026-12-19T20:17:12.287Z",
     "detail": "已不含 \"\"incidents\":[]\""
   },
   "github-incident": {
     "found": false,
     "fingerprint": "f942e98625aa96bcc92f3d986c33dd48cdbe61dec496a90ce2754449ca0cfea8",
     "lastStatus": 200,
-    "lastChecked": "2026-12-19T17:16:20.475Z",
+    "lastChecked": "2026-12-19T20:17:12.211Z",
     "detail": "仍包含 \"\"incidents\":[]\""
   },
   "wsl-new-release": {
     "found": false,
     "fingerprint": "15116344f8c0bf618076971a3a39b6c6959e9811e647120acba61554af7bc1d0",
     "lastStatus": 200,
-    "lastChecked": "2026-12-19T17:16:21.007Z",
+    "lastChecked": "2026-12-19T20:17:13.297Z",
     "detail": "内容未变"
   },
   "node-new-release": {
     "found": false,
     "fingerprint": "9be95c6ea535615baf86d9f19955c6d7952f344e86f3a6384494a54b2e09f79c",
     "lastStatus": 200,
-    "lastChecked": "2026-12-19T17:16:21.659Z",
+    "lastChecked": "2026-12-19T20:17:13.718Z",
     "detail": "内容未变"
   },
   "my-shortlink-down": {
     "found": false,
     "fingerprint": "1cf3695fe7e93bd7c0240ccb7e1442a39e18928f9d50ee9b710b957862ef48d2",
     "lastStatus": 200,
-    "lastChecked": "2026-12-19T17:16:20.467Z",
+    "lastChecked": "2026-12-19T20:17:12.389Z",
     "detail": "仍包含 \"Shortlink\""
   },
   "v2ex-shenjia": {
     "found": false,
-    "fingerprint": "7d2d9ad6adbace6c97b9f5eec7ef0f6d568ef06ca10b3a33f8fca30889ce4743",
+    "fingerprint": "9092834391d60d08342e7ebd4e7a8037d6d5127c7a38e53cb06d7061628a3cdd",
     "lastStatus": 200,
-    "lastChecked": "2026-12-19T17:16:21.732Z",
-    "detail": "未包含 \"神价\" (长度 82821)"
+    "lastChecked": "2026-12-19T20:17:13.807Z",
+    "detail": "未包含 \"神价\" (长度 93459)"
   },
   "v2ex-yangmao": {
     "found": false,
-    "fingerprint": "7d2d9ad6adbace6c97b9f5eec7ef0f6d568ef06ca10b3a33f8fca30889ce4743",
+    "fingerprint": "9092834391d60d08342e7ebd4e7a8037d6d5127c7a38e53cb06d7061628a3cdd",
     "lastStatus": 200,
-    "lastChecked": "2026-12-19T17:16:21.730Z",
-    "detail": "未包含 \"羊毛\" (长度 82821)"
+    "lastChecked": "2026-12-19T20:17:13.812Z",
+    "detail": "未包含 \"羊毛\" (长度 93459)"
   }
 }
