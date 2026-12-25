@@ -1,51 +1,51 @@
 {
   "cloudflare-incident": {
     "found": true,
-    "fingerprint": "f3b6c7dbf458b2d79ee0cc9d182b435eb85a5bf3c3466c4b61850b95a05fdb08",
+    "fingerprint": "4615467145798e279ae2cbd07acd9829975c47e4092577e12652744bf597b1c1",
     "lastStatus": 200,
-    "lastChecked": "2026-12-25T17:57:04.774Z",
+    "lastChecked": "2026-12-25T22:23:38.917Z",
     "detail": "已不含 \"\"incidents\":[]\""
   },
   "github-incident": {
     "found": false,
-    "fingerprint": "22341a076f53f4b2a842d9e2f305bbaa277269bf65617c12152b6f078b2cb546",
+    "fingerprint": "e7c7d98d85f003430632e34330ccaad1b3da1dfa8cb9a0c11b05f5d82f7cb195",
     "lastStatus": 200,
-    "lastChecked": "2026-12-25T17:57:04.764Z",
+    "lastChecked": "2026-12-25T22:23:38.862Z",
     "detail": "仍包含 \"\"incidents\":[]\""
   },
   "wsl-new-release": {
     "found": false,
     "fingerprint": "15116344f8c0bf618076971a3a39b6c6959e9811e647120acba61554af7bc1d0",
     "lastStatus": 200,
-    "lastChecked": "2026-12-25T17:57:05.417Z",
+    "lastChecked": "2026-12-25T22:23:39.402Z",
     "detail": "内容未变"
   },
   "node-new-release": {
     "found": false,
     "fingerprint": "f39563d5b07fa11125e9c6ca5196d2e4a99695409762d42e8fc7719e7d2125da",
     "lastStatus": 200,
-    "lastChecked": "2026-12-25T17:57:06.491Z",
+    "lastChecked": "2026-12-25T22:23:40.302Z",
     "detail": "内容未变"
   },
   "my-shortlink-down": {
     "found": false,
     "fingerprint": "1cf3695fe7e93bd7c0240ccb7e1442a39e18928f9d50ee9b710b957862ef48d2",
     "lastStatus": 200,
-    "lastChecked": "2026-12-25T17:57:04.847Z",
+    "lastChecked": "2026-12-25T22:23:38.891Z",
     "detail": "仍包含 \"Shortlink\""
   },
   "v2ex-shenjia": {
     "found": false,
-    "fingerprint": "2ce28c69a647bf5e114ff0cfdbb3b0356387aee4d86f252f30feb8eb549da8c3",
+    "fingerprint": "7fd42ede00f3c2acac8f2c3a1d0d3b2a25129a92732852745256d72146b45aea",
     "lastStatus": 200,
-    "lastChecked": "2026-12-25T17:57:06.634Z",
-    "detail": "未包含 \"神价\" (长度 83119)"
+    "lastChecked": "2026-12-25T22:23:40.393Z",
+    "detail": "未包含 \"神价\" (长度 86379)"
   },
   "v2ex-yangmao": {
     "found": false,
-    "fingerprint": "2ce28c69a647bf5e114ff0cfdbb3b0356387aee4d86f252f30feb8eb549da8c3",
+    "fingerprint": "7fd42ede00f3c2acac8f2c3a1d0d3b2a25129a92732852745256d72146b45aea",
     "lastStatus": 200,
-    "lastChecked": "2026-12-25T17:57:06.630Z",
-    "detail": "未包含 \"羊毛\" (长度 83119)"
+    "lastChecked": "2026-12-25T22:23:40.390Z",
+    "detail": "未包含 \"羊毛\" (长度 86379)"
   }
 }
